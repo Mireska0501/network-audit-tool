@@ -1,0 +1,3 @@
+# Runtime: Python standard library only — nothing to install.
+# Development / tests only:
+pytest>=8
